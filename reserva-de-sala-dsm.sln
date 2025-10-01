@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "reserva-de-sala-dsm", "reserva-de-sala-dsm.csproj", "{B68F4201-DA3E-4D11-9A78-050269B3D130}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B68F4201-DA3E-4D11-9A78-050269B3D130}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B68F4201-DA3E-4D11-9A78-050269B3D130}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B68F4201-DA3E-4D11-9A78-050269B3D130}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B68F4201-DA3E-4D11-9A78-050269B3D130}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D44AAA42-7743-47B0-AA23-8E52B20EEAAB}
+	EndGlobalSection
+EndGlobal
